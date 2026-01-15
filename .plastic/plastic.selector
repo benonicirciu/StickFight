@@ -1,0 +1,4 @@
+repository "StickFight/StickFight@7972507898185@cloud"
+  path "/"
+    br "/main"
+    co "/main"
